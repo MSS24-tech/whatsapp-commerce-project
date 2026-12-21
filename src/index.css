@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #17211d; background: #f7f6f1; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+.font-display { font-family: 'Playfair Display', Georgia, serif; }
+.container-shell { width: min(1180px, calc(100% - 40px)); margin-inline: auto; }
+.field { display: block; width: 100%; border: 1px solid #e5e7eb; border-radius: 12px; background: #fff; padding: 12px 14px; font-size: 14px; font-weight: 400; outline: none; transition: border-color .2s, box-shadow .2s; }
+.field:focus { border-color: #315b45; box-shadow: 0 0 0 3px rgba(49,91,69,.1); }
+@media (min-width: 640px) { .container-shell { width: min(1180px, calc(100% - 64px)); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
