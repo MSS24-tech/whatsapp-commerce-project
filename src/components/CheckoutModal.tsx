@@ -4,8 +4,8 @@ import { useCart } from '../context/CartContext'
 import type { CheckoutDetails, OrderType } from '../types'
 import { buildWhatsAppUrl } from '../utils/whatsapp'
 
-const paymentQrImage = import.meta.env.VITE_PAYMENT_QR_IMAGE?.trim()
-const paymentUpiId = import.meta.env.VITE_PAYMENT_UPI_ID?.trim()
+const paymentQrImage = import.meta.env.VITE_PAYMENT_QR_IMAGE?.trim() || '/payment-qr.jpeg'
+const paymentUpiId = import.meta.env.VITE_PAYMENT_UPI_ID?.trim() || '7676169998@ybl'
 const pickupLocations = ['Banaswadi', 'Hanumantha Nagar'] as const
 const money = (value: number) => new Intl.NumberFormat('en-IN', {
   style: 'currency',

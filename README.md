@@ -25,7 +25,7 @@ Deploy the `dist/` directory to Vercel, Netlify, Cloudflare Pages, or another st
 - Replace the demo brand name, logo, copy, product catalogue, images, prices, and contact details.
 - Update `src/data/products.ts` with your full product information and prices. Brochure images are in `public/product-images/`.
 - Product prices in `src/data/products.ts` are treated as the final payable prices. Edit each amount to include any discount before checkout.
-- The provided payment QR is stored at `public/payment-qr.jpeg` and configured with `VITE_PAYMENT_QR_IMAGE=/payment-qr.jpeg`. If the QR does not scan, customers can use the fallback `VITE_PAYMENT_UPI_ID`. The payment step uses the final prices in the catalog; apply discounts to those prices before launch.
+- The provided payment QR is stored at `public/payment-qr.jpeg`; the app defaults to this image and the configured UPI ID if Vercel environment variables are missing. Optional `VITE_PAYMENT_QR_IMAGE` and `VITE_PAYMENT_UPI_ID` values can override these defaults. The payment step uses the final prices in the catalog; apply discounts to those prices before launch.
 - Customers must attach their payment screenshot manually after WhatsApp opens; Click-to-Chat cannot attach local files automatically.
 - Configure `VITE_WHATSAPP_NUMBER`, `VITE_STORE_NAME`, and `VITE_CURRENCY`.
 - Set actual shipping charges, tax rules, return policy, privacy policy, terms, and store pickup address.
