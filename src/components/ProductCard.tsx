@@ -1,4 +1,4 @@
-import { Plus, ArrowUpRight } from 'lucide-react'
+import { Plus } from 'lucide-react'
 import type { Product } from '../types'
 import { useCart } from '../context/CartContext'
 

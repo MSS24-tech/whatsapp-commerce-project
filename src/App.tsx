@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { ArrowDown, ArrowRight, BadgeCheck, Heart, Leaf, Menu, Sparkles } from 'lucide-react'
+import { ArrowRight, BadgeCheck, Heart, Leaf, Sparkles } from 'lucide-react'
 import { Header } from './components/Header'
 import { ProductCard } from './components/ProductCard'
 import { CartDrawer } from './components/CartDrawer'
