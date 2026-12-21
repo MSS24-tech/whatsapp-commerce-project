@@ -28,6 +28,7 @@ Deploy the `dist/` directory to Vercel, Netlify, Cloudflare Pages, or another st
 - The provided payment QR is stored at `public/payment-qr.jpeg`; the app defaults to this image and the configured UPI ID if Vercel environment variables are missing. Optional `VITE_PAYMENT_QR_IMAGE` and `VITE_PAYMENT_UPI_ID` values can override these defaults. The payment step uses the final prices in the catalog; apply discounts to those prices before launch.
 - Customers must attach their payment screenshot manually after WhatsApp opens; Click-to-Chat cannot attach local files automatically.
 - Configure `VITE_WHATSAPP_NUMBER`, `VITE_STORE_NAME`, and `VITE_CURRENCY`.
+- The WhatsApp number defaults to the current store number if `VITE_WHATSAPP_NUMBER` is missing from the deployment environment; set the variable in Vercel to override it.
 - Set actual shipping charges, tax rules, return policy, privacy policy, terms, and store pickup address.
 - Test the complete flow on iOS, Android, and desktop WhatsApp.
 

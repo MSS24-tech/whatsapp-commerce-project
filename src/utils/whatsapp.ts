@@ -5,7 +5,7 @@ const currency = (amount: number) => new Intl.NumberFormat('en-IN', {
 }).format(amount)
 
 export function buildWhatsAppUrl(items: CartItem[], details: CheckoutDetails, subtotal: number | null) {
-  const phone = String(import.meta.env.VITE_WHATSAPP_NUMBER || '').replace(/\D/g, '')
+  const phone = String(import.meta.env.VITE_WHATSAPP_NUMBER || '917676169998').replace(/\D/g, '')
   if (!phone || phone.includes('XXXXXXXXXX')) throw new Error('Please configure VITE_WHATSAPP_NUMBER in your .env file.')
   if (details.orderType === 'pickup' && !details.pickupLocation) throw new Error('Please choose a pickup location.')
   const store = import.meta.env.VITE_STORE_NAME || 'Mayur Tex'
